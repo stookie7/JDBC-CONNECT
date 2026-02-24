@@ -1,0 +1,40 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "RepositoryOrdersTest",
+            "request": "launch",
+            "mainClass": "dbutil.test.RepositoryOrdersTest",
+            "projectName": "jdbcjava_ed088fd4"
+        },
+        {
+            "type": "java",
+            "name": "RepositoryTest",
+            "request": "launch",
+            "mainClass": "dbutil.test.RepositoryTest",
+            "projectName": "jdbcjava_ed088fd4"
+        },
+        {
+            "type": "java",
+            "name": "DBInsertTest4",
+            "request": "launch",
+            "mainClass": "dbutil.DBInsertTest4",
+            "projectName": "jdbcjava_ed088fd4"
+        },
+        {
+            "type": "java",
+            "name": "DBInsertTest3",
+            "request": "launch",
+            "mainClass": "dbutil.DBInsertTest3",
+            "projectName": "jdbcjava_ed088fd4"
+        },
+        {
+            "type": "java",
+            "name": "DBSelectTest3",
+            "request": "launch",
+            "mainClass": "dbutil.DBSelectTest3",
+            "projectName": "jdbcjava_ed088fd4"
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "C++ Build (Single File)",
+            "type": "shell",
+            "command": "C:\\msys64\\msys2_shell.cmd",
+            "args": [
+                "-ucrt64",
+                "-defterm",
+                "-here",
+                "-no-start",
+                "-c",
+                "g++ -fdiagnostics-color=always -g -std=c++20 -Wall -Wextra ${fileBasename} -o ${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "C++20 표준으로 단일 파일 컴파일"
+        },
+        {
+            "label": "C++ Build (All cpp in folder)",
+            "type": "shell",
+            "command": "C:\\msys64\\msys2_shell.cmd",
+            "args": [
+                "-ucrt64",
+                "-defterm",
+                "-here",
+                "-no-start",
+                "-c",
+                "g++ -fdiagnostics-color=always -g -std=c++20 -Wall -Wextra *.cpp -o ${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": "build",
+            "detail": "폴더 내 모든 cpp 파일 컴파일"
+        }
+    ]
+}

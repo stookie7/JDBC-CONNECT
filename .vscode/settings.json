@@ -1,10 +1,10 @@
 {
-    "java.project.sourcePaths": [
-        "src"
-    ],
-    "java.project.outputPath": "bin",
+    "java.dependency.packagePresentation": "hierarchical",
+
     "java.project.referencedLibraries": [
-        "lib/**/*.jar"
+        "C:\\JAVAPROJECTS\\jdbcjava\\jdbcjava\\lib\\lombok-1.18.42.jar",
+        "C:\\JAVAPROJECTS\\jdbcjava\\jdbcjava\\lib\\mysql-connector-j-9.6.0.jar"
     ],
-    "java.dependency.packagePresentation": "hierarchical"
+
+    "java.jdt.ls.vmargs": "-javaagent:C:\\JAVAPROJECTS\\jdbcjava\\jdbcjava\\lib\\lombok-1.18.42.jar"
 }

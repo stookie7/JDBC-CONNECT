@@ -4,7 +4,9 @@
     "java.project.referencedLibraries": [
         "C:\\JAVAPROJECTS\\jdbcjava\\jdbcjava\\lib\\lombok-1.18.42.jar",
         "C:\\JAVAPROJECTS\\jdbcjava\\jdbcjava\\lib\\mysql-connector-j-9.6.0.jar"
+        
     ],
 
     "java.jdt.ls.vmargs": "-javaagent:C:\\JAVAPROJECTS\\jdbcjava\\jdbcjava\\lib\\lombok-1.18.42.jar"
+    
 }

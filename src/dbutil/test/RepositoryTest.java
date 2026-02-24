@@ -57,7 +57,7 @@ public class RepositoryTest {
         if (search2 != null)
             System.out.println("search(userId, username) 결과 성공");
         else
-            System.out.println("search(userId, username) 결과 성공");
+            System.out.println("search(userId, username) 결과 실패");
 
         // 레코드 삭제
         testresult = repository.userDel(searchResult.get());
